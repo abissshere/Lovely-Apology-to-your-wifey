@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Apology to My Wifey</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        overflow: hidden;
+        background: #ffdde1; /* soft pink */
+        font-family: "Poppins", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* Floating hearts */
+    .heart {
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        background: red;
+        transform: rotate(45deg);
+        animation: float 5s infinite ease-in-out;
+    }
+
+    .heart:before,
+    .heart:after {
+        content: "";
+        width: 20px;
+        height: 20px;
+        background: red;
+        border-radius: 50%;
+        position: absolute;
+    }
+
+    .heart:before {
+        top: -10px;
+        left: 0;
+    }
+
+    .heart:after {
+        left: -10px;
+        top: 0;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0) rotate(45deg); opacity: 1; }
+        100% { transform: translateY(-800px) rotate(45deg); opacity: 0; }
+    }
+
+    /* Apology Card */
+    .card {
+        background: white;
+        padding: 25px;
+        width: 80%;
+        max-width: 400px;
+        border-radius: 16px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        text-align: center;
+        animation: fadeIn 2s ease;
+        position: relative;
+        z-index: 10;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+        color: #e6005c;
+        margin-bottom: 15px;
+    }
+
+    p {
+        color: #333;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<script>
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 5000);
+    }
+
+    setInterval(createHeart, 300);
+</script>
+
+<!-- Apology Message Card -->
+<div class="card">
+    <h2>My Wifey ❤️</h2>
+    <p>
+        <br><br>
+        SONI JAANN MERA BACHA MERI JAAN IM TRULY SORRY FOR WHAT I HAVE DONE BACHA LIKE I TAKE FULL RESPONSIBILITY OF IT MERA BEBE I DIDNT REALLY MEAN TO HURT YOU MERI JAAN IM SO SORRY MERA BEBE THAT IT JAD TO BE LIKE THIS IM SO CRUEL AND HARSH I DIDNT MEAN TO DO ALL THIS I REALLY WOULD SLEEP ON FLOOR IF MY BEBE WANTS ME TO OR KISS HER FEET IDC ILL EVEN APOLOGIZE TO YOU IN MALL IF YOU WANT MY BABYYY IM SO SORRYY FOR HURTING YOU LIKE THIS BACHA I DIDNT MEAN TO SHEHZADA MERI GALTI THI FOR HURTING YOU LIKE THAT IK MY BABYY DESERVES ALL MY ATTENTION AND LOVE BACHA IM DEEPLY SORRY FOR WHAT I DID. WITH ALL MY HEART TRULY YOURS
+HUBBY💗
+    </p>
+</div>
+
+</body>
+</html>
